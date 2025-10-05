@@ -1,0 +1,23 @@
+# === Backend (Spring Boot) ===
+target/
+*.jar
+*.class
+
+# === Frontend (React/Angular/Vue) ===
+node_modules/
+dist/
+build/
+
+# === Logs & Tmp Files ===
+*.log
+*.tmp
+
+# === IDE & OS Files ===
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# === Security Files ===
+.env
+application-*.properties
